@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tamil FM Radio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+  <div class="header-top">
+    <div class="header-logo-row">
+<img src="radio icon.png" alt="Radio Icon" class="radio-logo">
+  <div class="header-title-text">
+    <h1>Tamil FM Radio</h1>
+    <p>உங்களுக்குப் பிடித்த தமிழ் வானொலி நிலையங்களை நேரலைக் கேளுங்கள்</p>
+  </div>
+</div>
+    <div class="header-search">
+      <input type="text" id="search" placeholder="வானொலி பெயரை தேடுங்கள்...">
+    </div>
+  </div>
+  <nav>
+    <ul id="category-nav"></ul>
+  </nav>
+</header>
+  <main>
+    <div id="station-grid" class="grid"></div>
+  </main>
+
+  <footer>
+    <div id="music-bar">
+  <p id="now-playing">🎧 தற்போது ஒளிபரப்பாகிறது: எதுவும் இல்லை</p>
+  <div class="controls">
+    <button id="play-pause">▶</button>
+    <div class="volume-control">
+        <span class="volume-icon">🔉</span>
+        <input type="range" id="volume" min="0" max="1" step="0.01" value="1">
+        <span class="volume icon">🔊</span>
+    </div>
+  </div>
+  <audio id="global-player" style="display:none;"></audio>
+</div>
+    <div class="app-promo">
+  <img src="logo.png" alt="App Logo" class="app-logo">
+  <div class="app-details">
+    <h2>Tamil FM Radio App</h2>
+    <p>உங்களுக்குப் பிடித்த தமிழ் வானொலி நிலையங்களை எளிதாகக் கேட்க, எங்கள் மொபைல் செயலியை பதிவிறக்குங்கள்.</p>
+    <a href="https://play.google.com/store/apps/details?id=com.lazyPanda.Diwan" class="download-btn">📲 Download Now</a>
+  </div>
+</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
